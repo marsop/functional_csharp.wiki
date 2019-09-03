@@ -1,4 +1,8 @@
-**Avoid** exposing any kind of mutable collection in interfaces. Instead, use [IReadOnlyCollection<T>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlycollection-1?view=netcore-3.0), [IReadOnlyList<T>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1?view=netcore-3.0) and [IReadOnlyDictionary<T>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlydictionary-2?view=netcore-3.0) in order to expose the elements of the collection.
+**Avoid** exposing any kind of mutable collection in interfaces. Instead, use [IReadOnlyCollection\<T\>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlycollection-1?view=netcore-3.0), [IReadOnlyList\<T\>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1?view=netcore-3.0) and [IReadOnlyDictionary\<T\>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlydictionary-2?view=netcore-3.0) in order to expose the elements of the collection.
+
+## Rationale
+
+Allowing external callers to change the state of the class is an anti-pattern because it breaks the encapsulation and should be avoided.
 
 ## Bad example
 
@@ -28,5 +32,5 @@ Here, the class implementing `IPerson` (let's call this class `Citizen`) does ex
 ## Links
 
 * [IReadOnlyCollection\<T\> ](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlycollection-1?view=netcore-3.0)
-* [IReadOnlyList <T> ](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1?view=netcore-3.0) 
-* [IReadOnlyDictionary <T> ](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlydictionary-2?view=netcore-3.0)
+* [IReadOnlyList\<T\>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlylist-1?view=netcore-3.0) 
+* [IReadOnlyDictionary\<T\>](https://docs.microsoft.com/en-us/dotnet/api/system.collections.generic.ireadonlydictionary-2?view=netcore-3.0)
