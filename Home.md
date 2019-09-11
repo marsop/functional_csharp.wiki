@@ -10,3 +10,4 @@ List of Concepts:
 * [[Properties over Fields]]
 * [[No public fields]]
 * [[Incomplete State|Do not allow representation of incomplete states]]
+* [[Invalid State|Do not allow representation of invalid states]]
