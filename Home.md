@@ -4,7 +4,7 @@ This wiki has been created with the idea of laying out foundations for more func
 
 List of Concepts:
 
-* [[Immutability]]
+* [[Immutability|Avoid mutable classes]]
 * [[Readonly Interfaces|Do use readonly interfaces]]
 * [[Linq over For-Loops]]
 * [[Properties over Fields]]
