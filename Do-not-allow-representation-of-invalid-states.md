@@ -12,14 +12,14 @@ class Person {
   public Person() {}
 }
 
-...
-
-Person programmer = new Person();
-programmer.Name = "Alberto";
-
 ```
 
 This is incorrect because it allows us to create a person without a name. Even though this could be a "valid" state for some newborns, it is usually not what we want to represent (and anyway anybody that is old enough to program should have a name 😄)
+
+```csharp
+Person programmer = new Person();
+programmer.Name = "Alberto";
+```
 
 ## Good Example
 
@@ -35,4 +35,8 @@ class Person {
 
 ```
 
-Here it would not be possible to create a `Person` without a `Name`. Which is usually what we want. This code also do not allows to reassign the name, which is usually correct (although based on Business requirements this can be wrong - for example for a game character which can dynamically change names)
+This constructor is much better since using it, it would not be possible to create a `Person` without a `Name`. This way of constructing objects has also the benefit of disabling the [[reassignation of properties|Avoid mutable classes]], which is usually correct (although based on Business requirements this can be wrong - for example for a game character which can dynamically change names)
+
+## See also
+
+* [[Immutability|Avoid mutable classes]]
