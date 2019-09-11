@@ -33,6 +33,6 @@ class Person {
   }
 }
 
-...
+```
 
 Here it would not be possible to create a `Person` without a `Name`. Which is usually what we want. This code also do not allows to reassign the name, which is usually correct (although based on Business requirements this can be wrong - for example for a game character which can dynamically change names)
