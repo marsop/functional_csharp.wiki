@@ -9,4 +9,4 @@ List of Concepts:
 * [[Linq over For-Loops]]
 * [[Properties over Fields]]
 * [[No public fields]]
-* [[Invalid States|Do not allow representation of invalid states]]
+* [[Incomplete State|Do not allow representation of incomplete states]]
