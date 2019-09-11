@@ -40,3 +40,4 @@ This constructor is much better since using it, it would not be possible to crea
 ## See also
 
 * [[Immutability|Avoid mutable classes]]
+* [[Validity|Do validate in constructor]]
